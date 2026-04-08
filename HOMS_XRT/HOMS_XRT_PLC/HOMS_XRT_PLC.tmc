@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<TcModuleClass xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.beckhoff.com/schemas/2009/05/TcModuleClass" Hash="{155550CA-4A4B-3247-6499-8A4F3E4CE11C}" GeneratedBy="TwinCAT XAE Plc">
+<TcModuleClass xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.beckhoff.com/schemas/2009/05/TcModuleClass" Hash="{E664B7B6-0732-57BE-CCC7-BC3785D8A386}" GeneratedBy="TwinCAT XAE Plc">
   <DataTypes>
     <DataType>
       <Name Namespace="Tc2_SerialCom">ComSerialLineMode_t</Name>
@@ -54450,7 +54450,7 @@ The BPTM will throw an error if the arbiter does not have enough space for the t
           <AreaNo AreaType="InputDst" CreateSymbols="true">0</AreaNo>
           <Name>SerialIO Inputs</Name>
           <ContextId>0</ContextId>
-          <ByteSize>85917696</ByteSize>
+          <ByteSize>85852160</ByteSize>
           <Symbol>
             <Name>GVL_SerialIO.Serial_stComIn_MR1L3</Name>
             <Comment> M1L3 In Serial Comm Array</Comment>
@@ -54581,7 +54581,7 @@ The BPTM will throw an error if the arbiter does not have enough space for the t
           <AreaNo AreaType="OutputSrc" CreateSymbols="true">1</AreaNo>
           <Name>SerialIO Outputs</Name>
           <ContextId>0</ContextId>
-          <ByteSize>85917696</ByteSize>
+          <ByteSize>85852160</ByteSize>
           <Symbol>
             <Name>GVL_SerialIO.Serial_stComOut_MR1L3</Name>
             <Comment> M1 Out Serual Comm Array</Comment>
@@ -54710,7 +54710,7 @@ The BPTM will throw an error if the arbiter does not have enough space for the t
           <AreaNo AreaType="Internal" CreateSymbols="true">3</AreaNo>
           <Name>SerialIO Internal</Name>
           <ContextId>0</ContextId>
-          <ByteSize>85917696</ByteSize>
+          <ByteSize>85852160</ByteSize>
           <Symbol>
             <Name>P_Serial_Com.fbSerialLineControl_EL6001_MR1L3</Name>
             <Comment> M1 Serial Comm Function Block</Comment>
@@ -54866,7 +54866,7 @@ The BPTM will throw an error if the arbiter does not have enough space for the t
           <AreaNo AreaType="Internal" CreateSymbols="true">19</AreaNo>
           <Name>PiezoDriver Internal</Name>
           <ContextId>1</ContextId>
-          <ByteSize>85917696</ByteSize>
+          <ByteSize>85852160</ByteSize>
           <Symbol>
             <Name>Global_Variables.GLOBAL_FORMAT_HASH_PREFIX_TYPE</Name>
             <Comment> Global hash prefix type constant used for binary, octal or hexadecimal string format type </Comment>
@@ -55477,7 +55477,7 @@ Beckhoff</Comment>
           <AreaNo AreaType="InputDst" CreateSymbols="true">32</AreaNo>
           <Name>PlcTask Inputs</Name>
           <ContextId>2</ContextId>
-          <ByteSize>85917696</ByteSize>
+          <ByteSize>85852160</ByteSize>
           <Symbol>
             <Name>lcls_twincat_optics.GVL_TestStructs.TestPitch_LimitSwitches.diEncCnt</Name>
             <Comment>Raw encoder count</Comment>
@@ -60588,7 +60588,7 @@ Beckhoff</Comment>
           <AreaNo AreaType="OutputSrc" CreateSymbols="true">33</AreaNo>
           <Name>PlcTask Outputs</Name>
           <ContextId>2</ContextId>
-          <ByteSize>85917696</ByteSize>
+          <ByteSize>85852160</ByteSize>
           <Symbol>
             <Name>GVL.bXRT_M2_OUT</Name>
             <Comment>MPS Outputs</Comment>
@@ -61791,7 +61791,7 @@ Beckhoff</Comment>
           <AreaNo AreaType="Internal" CreateSymbols="true">35</AreaNo>
           <Name>PlcTask Internal</Name>
           <ContextId>2</ContextId>
-          <ByteSize>85917696</ByteSize>
+          <ByteSize>85852160</ByteSize>
           <Symbol>
             <Name>DefaultGlobals.stSys</Name>
             <Comment>Included for you</Comment>
@@ -72194,7 +72194,7 @@ PMPS State Stage; bPowerSelf:=False</Comment>
           <AreaNo AreaType="RetainSrc" CreateSymbols="true">36</AreaNo>
           <Name>PlcTask Retains</Name>
           <ContextId>2</ContextId>
-          <ByteSize>85917696</ByteSize>
+          <ByteSize>85852160</ByteSize>
           <Symbol>
             <Name>PMPS_GVL.SuccessfulPreemption</Name>
             <Comment> Any time BPTM applies a new BP request which is confirmed</Comment>
@@ -72274,7 +72274,7 @@ PMPS State Stage; bPowerSelf:=False</Comment>
         </Property>
         <Property>
           <Name>ChangeDate</Name>
-          <Value>2025-10-21T11:53:57</Value>
+          <Value>2026-04-07T16:49:20</Value>
         </Property>
         <Property>
           <Name>GeneratedCodeSize</Name>
@@ -72282,7 +72282,7 @@ PMPS State Stage; bPowerSelf:=False</Comment>
         </Property>
         <Property>
           <Name>GlobalDataSize</Name>
-          <Value>81776640</Value>
+          <Value>81780736</Value>
         </Property>
       </Properties>
     </Module>
